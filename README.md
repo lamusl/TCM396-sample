@@ -6,6 +6,9 @@ TCM396 is a large-scale, expert-verified multimodal dataset. It contains 90,664 
 In addition to visual images, TCM396 provides structured metadata, including hierarchical taxonomic categories and detailed morphological attributes of each medicinal species, supporting multi-granular and multimodal modeling for fine-grained recognition tasks. The dataset is constructed through a standardized pipeline of data collection, systematic cleaning, and professional validation, forming a comprehensive and rigorous benchmark for computational TCM research.
 
 Data Availability Statement
+
 Only partial representative samples are publicly released in this repository for peer review. The complete TCM396 dataset is not publicly accessible at present. For academic non-commercial research purposes, researchers can apply for the full dataset after the paper acceptance.
+
 Application Email: lanshanzhen@cuc.edu.cn
+
 We will process academic requests and provide the full dataset resources for legitimate research use.
